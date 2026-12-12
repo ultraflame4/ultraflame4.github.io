@@ -252,9 +252,10 @@ skills:
 flags: [ featured ]
 index_hint: 0
 start: sep 1 2026
-
+end: sep 12 2026
 status: work in progress
-
+links:
+    - Live demo: https://inuis-blog.vercel.app
 ---
 ## It's Not Ugly, It's Simple (I.N.U.I.S)
 
@@ -267,7 +268,9 @@ No trackers, minimal JavaScript, and some CSS. Self-hostable, cheap to run, and 
 - **Self-hostable** — easily self hostable as a single binary.
 - **Cheap to run** — minimal resource footprint
 - **Public API** — Fetch posts easily for integration into portfolio websites. (*only for published posts)
-- **Private** — Pen your thoughts freely. Don't worry about public judgement.`,tn=l({default:()=>nn}),nn=`---
+- **Private** — Pen your thoughts freely. Don't worry about public judgement.
+
+Live demo: [inuis-blog.vercel.app](https://inuis-blog.vercel.app)`,tn=l({default:()=>nn}),nn=`---
 #yaml-language-server: $schema=https://raw.githubusercontent.com/ultraflame4/ultraflame4.github.io/v6-dev/public/schema-attributes.json
 title: Moosic App Electric Boogalo
 flags:
