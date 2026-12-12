@@ -255,7 +255,7 @@ start: sep 1 2026
 end: sep 12 2026
 status: work in progress
 links:
-    - Live demo: https://inuis-blog.vercel.app
+    - Live demo: https://inuis-blog.vercel.app/posts/MHWRjSpPR8K41oRjhc5TmA
 ---
 ## It's Not Ugly, It's Simple (I.N.U.I.S)
 
@@ -270,7 +270,15 @@ No trackers, minimal JavaScript, and some CSS. Self-hostable, cheap to run, and 
 - **Public API** — Fetch posts easily for integration into portfolio websites. (*only for published posts)
 - **Private** — Pen your thoughts freely. Don't worry about public judgement.
 
-Live demo: [inuis-blog.vercel.app](https://inuis-blog.vercel.app)`,tn=l({default:()=>nn}),nn=`---
+Checkout the [Live Demo](https://inuis-blog.vercel.app/posts/MHWRjSpPR8K41oRjhc5TmA)
+
+The live demo is hosted on [vercel](https://vercel.com/) (free tier) with the [neon](https://neon.com/) (free tier).
+
+<small>
+
+**note**: The demo is effectively _readonly_ for security reasons. User signups are disabled.
+
+</small>`,tn=l({default:()=>nn}),nn=`---
 #yaml-language-server: $schema=https://raw.githubusercontent.com/ultraflame4/ultraflame4.github.io/v6-dev/public/schema-attributes.json
 title: Moosic App Electric Boogalo
 flags:
